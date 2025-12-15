@@ -228,7 +228,7 @@ function showConfirmationMessage(event) {
 
             // Redirect after 3 seconds 
             setTimeout(() => {
-                window.location.href = "home.html"; 
+                window.location.href = "index.html"; 
             }, 3000);
         } else {
             console.error("Error: 'order-confirmation' element not found in the HTML.");
