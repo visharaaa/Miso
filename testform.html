@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="testform.css">
+    <link href='https://fonts.googleapis.com/css?family=League Spartan' rel='stylesheet'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/flavicon.svg">
+    
+    <title>Order Form</title>    
+</head>
+<body>
+
+<!-- Logo -->
+<div class="logo-container">
+    <img src="images/hero1.svg" alt="Miso Logo">
+</div>
+
+<!-- Divider Line -->
+<div class="divider"></div>
+
+<!-- Order Section -->
+<div class="order-container">
+    <!-- Left: Order Form -->
+    <div class="order-form">
+        <form id="orderForm">
+            <h2>Sender Details</h2>
+
+            <!--Dropdown -->
+            <select id="region">
+                <option value="">Select your region</option>
+                <option value="city1">Bambalapitiya</option>
+                <option value="city2">Colpetty</option>
+                <option value="city3">Wellawatte</option>
+                <option value="city3">Havelock</option>
+                <option value="city3">Colombo 07</option>
+            </select>
+
+            <!-- Name Fields -->
+            <div class="row">
+                <div>
+                    <input type="text" id="first-name" name="first-name" placeholder="First Name">
+                    <div id="first-name-error" class="error-message">*First name is required</div>
+                </div>
+                <div>
+                    <input type="text" id="last-name" name="last-name" placeholder="Last Name">
+                </div>
+            </div>
+
+            <!-- Address -->
+            <input type="text" id="address" name="address" placeholder="Street Address">
+            <input type="text" id="apartment" name="apartment" placeholder="Apartment, suite, etc. (optional)">
+
+            <!-- City & Email -->
+            <div class="row">
+                <div>
+                    <input type="text" id="city" name="city" placeholder="City">
+                </div>
+                <div>
+                    <input type="email" id="email" name="email" placeholder="Email Address">
+                </div>
+            </div>
+
+            <!-- Phone Number -->
+            <input type="text" id="phone" name="phone" placeholder="Phone Number">
+
+            <!-- Checkboxes -->
+            <div class="checkbox-container">
+                <div>
+                    <input type="checkbox" id="save-info" name="save-info">
+                    <label for="save-info">Save this information for next time</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="offers" name="offers">
+                    <label for="offers">Text me with news and offers</label>
+                </div>
+            </div>
+
+            <br>
+
+            <!-- Delivery Address Section -->
+            <h2>Delivery Details</h2>
+
+            <!-- Same as Sender Checkbox -->
+            <div class="checkbox-container">
+                <div>
+                    <input type="checkbox" id="same-as-sender" name="same-as-sender">
+                    <label for="same-as-sender">Same as sender</label>
+                </div>
+            </div>
+
+            <!-- Shipping Address Fields -->
+            <div id="shipping-address-fields">
+                <div class="row">
+                    <div>
+                        <input type="text" id="shipping-first-name" name="shipping-first-name" placeholder="First Name">
+                    </div>
+                    <div>
+                        <input type="text" id="shipping-last-name" name="shipping-last-name" placeholder="Last Name">
+                    </div>
+                </div>
+                <input type="text" id="shipping-address" name="shipping-address" placeholder="Street Address">
+                <input type="text" id="shipping-apartment" name="shipping-apartment" placeholder="Apartment, suite, etc. (optional)">
+                <input type="text" id="shipping-phone" name="shipping-phone" placeholder="Phone Number">
+                <textarea id="more-instructions" name="more-instructions" placeholder="Any additional instructions (e.g., landmark, special delivery instructions)" rows="4"></textarea>
+            </div>
+
+            <br>
+
+            <!-- Payment Method Section -->
+            <h2>Payment Method</h2>
+            <div class="payment-method-container">
+                <div class="payment-option">
+                    <input type="radio" id="online-payment" name="payment-method" value="online">
+                    <label for="online-payment">Online Payment</label>
+                </div>
+                <hr>
+                <div class="payment-option">
+                    <input type="radio" id="on-delivery" name="payment-method" value="delivery">
+                    <label for="on-delivery">Pay on Delivery</label>
+                </div>
+            </div>
+
+            <!-- Payment Sub-options -->
+            <div class="payment-method-subcontainer">
+                <!-- Online Payment Options -->
+                <div class="online-payment-options payment-method-container" id="online-payment-options">
+                    <div class="payment-option">
+                        <input type="radio" id="amex" name="online-payment" value="amex">
+                        <label for="amex">AMEX</label>
+                        <img src="form-images/amex.svg" alt="AMEX Icon" class="payment-icon">
+                    </div>
+                    <hr>
+                    <div class="payment-option">
+                        <input type="radio" id="visa" name="online-payment" value="visa">
+                        <label for="visa">Visa/MasterCard</label>
+                        <div class="visa-master-container">
+                            <img src="form-images/visa.svg" alt="Visa Icon">
+                            <img src="form-images/master.svg" alt="MasterCard Icon">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pay on Delivery Options -->
+                <div class="delivery-payment-options payment-method-container" id="delivery-payment-options">
+                    <div class="payment-option">
+                        <input type="radio" id="cash" name="delivery-payment" value="cash">
+                        <label for="cash">Cash</label>
+                        <img src="form-images/cash.svg" alt="Cash Icon" class="payment-icon cash-icon">
+                    </div>
+                    <hr>
+                    <div class="payment-option">
+                        <input type="radio" id="amex-delivery" name="delivery-payment" value="amex">
+                        <label for="amex-delivery">AMEX</label>
+                        <img src="form-images/amex.svg" alt="AMEX Icon">
+                    </div>
+                    <hr>
+                    <div class="payment-option">
+                        <input type="radio" id="visa-delivery" name="delivery-payment" value="visa">
+                        <label for="visa-delivery">Visa/MasterCard</label>
+                        <div class="visa-master-container">
+                            <img src="form-images/visa.svg" alt="Visa Icon">
+                            <img src="form-images/master.svg" alt="MasterCard Icon">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button type="submit" class="confirm-order-btn">Confirm Order</button>
+        </form>
+
+        <!-- Order Confirmation Message -->
+        <div id="order-confirmation" class="order-confirmation" style="display: none;">
+            <img src="form-images/bike.gif" alt="Confirmation Animation" class="confirmation-gif">
+            <p>Order is placed!</p>
+        </div>
+    </div>
+
+    <p id="success-message" style="display: none; color: green; font-weight: bold;"></p>
+
+
+    <!-- Right Side: Order Summary -->
+    <div class="order-summary">
+        <h2>Order Summary</h2>
+        <div class="summary-box">
+            <div id="order-items"></div>
+            <div id="order-total">
+                <div class="order-total-row">
+                    <div class="total-label">Delivery Fee (Standard):</div>
+                    <div class="total-value" id="order-shipping">LKR 400</div>
+                </div>
+                <div class="order-total-row">
+                    <div class="total-label">Service Charge (10%):</div>
+                    <div class="total-value" id="order-service-charge">LKR 100</div>
+                </div>
+                <div class="order-total-row">
+                    <div class="total-label">Subtotal:</div>
+                    <div class="total-value" id="order-subtotal">LKR 500</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="order.js"></script>
+
+</body>
+</html>

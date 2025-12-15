@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="menu.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu — Order Now!</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"/>
+    <link rel="icon" type="image/png" href="images/flavicon.svg">
+    <link href='https://fonts.googleapis.com/css?family=League Spartan' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Darumadrop+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+</head>
+    <body>
+
+    <header class="header">
+
+        <a href="home.html" class="logo">
+            <img src="images/misoheaderbeige.svg" alt="Miso Logo">
+        </a>
+
+            <ul class="navbar">
+                <li><a href="home.html">HOME</a></li>
+                <li><a href="about.html">ABOUT US</a></li>
+                <li><a href="menu.html">MENU</a></li>
+                <li><a href="reviews.html">REVIEWS</a></li>
+                <li><a href="#footer">CONTACT</a></li>
+            </ul>
+            
+            <div class="cta-button">
+                <button id="cart-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+                        <path d="M5.757 1.071a.5.5 0 0 1 .172.686L3.383 6h9.234L10.07 1.757a.5.5 0 1 1 .858-.514L13.783 6H15a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1v4.5a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 1 13.5V9a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h1.217L5.07 1.243a.5.5 0 0 1 .686-.172zM2 9v4.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V9zM1 7v1h14V7zm3 3a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 4 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 6 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 8 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3a.5.5 0 0 1 .5-.5m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3a.5.5 0 0 1 .5-.5"/>
+                    </svg>
+                </button>
+            </div>
+            
+                
+        <div class="toggle-btn">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        
+        <div class="dropdown-menu">
+                <button class="close-btn">&times;</button> 
+                <ul>
+                    <li><a href="home.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT US</a></li>
+                    <li><a href="menu.html">MENU</a></li>
+                    <li><a href="reviews.html">REVIEWS</a></li>
+                    <li><a href="#footer">CONTACT</a></li>
+                    <li>
+                        <button id="cart-btn-dropdown">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+                                <path d="M5.757 1.071a.5.5 0 0 1 .172.686L3.383 6h9.234L10.07 1.757a.5.5 0 1 1 .858-.514L13.783 6H15a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1v4.5a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 1 13.5V9a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h1.217L5.07 1.243a.5.5 0 0 1 .686-.172zM2 9v4.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V9zM1 7v1h14V7zm3 3a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 4 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 6 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 8 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3a.5.5 0 0 1 .5-.5m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3a.5.5 0 0 1 .5-.5"/>
+                            </svg>
+                        </button> 
+                        
+                    </li>
+                </ul>
+        </div>
+
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+            const menu = document.querySelector(".dropdown-menu");
+            const toggleBtn = document.querySelector(".toggle-btn"); 
+            const closeBtn = document.querySelector(".close-btn");
+
+            toggleBtn.addEventListener("click", function () {
+                menu.classList.toggle("open");
+            });
+
+            closeBtn.addEventListener("click", function () {
+                menu.classList.remove("open");
+            });
+
+            // Close menu when clicking outside of it
+            document.addEventListener("click", function (event) {
+                if (!menu.contains(event.target) && !toggleBtn.contains(event.target)) {
+                    menu.classList.remove("open");
+                }
+            });                    
+            });
+
+            window.onscroll = function() { scrollFunction() };
+
+            function scrollFunction() {
+                const navbar = document.querySelector('.navbar');
+                const logo = document.querySelector('.logo img');
+                const header = document.querySelector('.header');
+                
+                if (document.body.scrollTop > 80 || document.documentElement.scrollTop > 80) {
+                    // Shrink navbar and logo
+                    navbar.style.fontSize = '14px'; 
+                    logo.style.height = '60px';      
+                    header.style.padding = '5px 5%'; 
+                    header.style.background = '#ec3c20'
+                    
+                } else {
+                    // Reset to default size when scrolling up
+                    navbar.style.fontSize = '16px';  
+                    logo.style.height = '80px';      
+                    header.style.padding = '10px 5%'; 
+                    header.style.background = 'transparent'
+                }
+
+
+                document.addEventListener('DOMContentLoaded', function() {
+                const navLinks = document.querySelectorAll('.navbar a');
+                const currentPage = window.location.pathname.split('/').pop(); // Get the filename of the current page
+
+                navLinks.forEach(link => {
+                    const linkPath = link.getAttribute('href').split('/').pop();
+                    if (linkPath === currentPage) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+            }        
+    </script>
+
+    </header>
+    
+                    <!-- IMAGE SECTION AT TOP -->
+                    <section class="about-hero">
+                        <img src="images/aboutmiso.svg" alt="Restaurant Logo" class="hero-logo">
+                    </section>
+
+                    <!-- Section 1: Our Story -->
+                    <section class="about-section">
+                        <div class="about-container">
+                            <div class="about-content">
+                                <div class="about-text">
+                                    <img src="images/about5.png" alt="Our Story Title" class="section-heading-img">
+                                    <p>
+                                        The idea for Miso was born during our time studying in Japan. The food we had, the people we met, and everything about the experience was incredible. Inspired by those unforgettable moments, we wanted to bring a piece of Japan back to Sri Lanka.
+                                    </p>
+                                    <p>
+                                        With that inspiration, we created Miso — a modern restaurant that not only celebrates the vibrancy of Japanese cuisine but also honors its authentic traditions. Our goal is to build a community where we can share the warmth, flavors, and experiences that made Japan so special to us.
+                                    </p>
+                                </div>
+                                <div class="about-image">
+                                    <img src="images/about2.jpeg" alt="Our Story">
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <div class="ticker-container">
+                        <div class="ticker-wrapper">
+                            <span class="ticker-text">COMING SOON TO UBER EATS!</span>
+                            <span class="circle"></span>
+                            <span class="ticker-text">JOIN OUR COMMUNITY TODAY!</span>
+                            <span class="circle"></span>
+                            <span class="ticker-text">COMING SOON TO UBER EATS!</span>
+                            <span class="circle"></span>
+                            <span class="ticker-text">JOIN OUR COMMUNITY TODAY!</span>
+                            <span class="circle"></span>
+                        </div>
+                        <div class="ticker-wrapper" aria-hidden="true">
+                            <span class="ticker-text">JOIN OUR COMMUNITY TODAY!</span>
+                            <span class="circle"></span>
+                            <span class="ticker-text">COMING SOON TO UBER EATS!</span>
+                            <span class="circle"></span>
+                            <span class="ticker-text">JOIN OUR COMMUNITY TODAY!</span>
+                            <span class="circle"></span>
+                            <span class="ticker-text">COMING SOON TO UBER EATS!</span>
+                            
+                        </div>
+                    </div>
+
+
+                    <!-- Section 2: Our Philosophy -->
+                    <section class="about-section">
+                        <div class="about-container">
+                            <div class="about-content reverse">
+                                <div class="about-image">
+                                    <img src="images/about3.jpg" alt="Our Philosophy">
+                                </div>
+                                <div class="about-text">
+                                    <img src="images/about4.png" alt="Our Philosophy Title" class="section-heading-img">
+                                    <p>
+                                        We believe that food is more than just nourishment — it’s a bridge between cultures, a spark for meaningful conversations, and a source of comfort. At Miso, we focus on every detail to create an experience that goes beyond the meal itself.
+                                    </p>
+                                    <p>
+                                        Miso is not just a restaurant; it’s a space where tradition meets modernity, where craftsmanship is valued, and where community thrives. We aim to make every meal at Miso a moment to remember.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+
+        <!-- FOOTER -->
+
+
+        <footer id = "footer">
+            <div class="footer-container">
+                <div class="footer-section brand">
+                    <h1 class="footer-logo">MISO</h1>
+
+                    <br><br><br><br>
+
+                    <h3>SOCIALS</h3>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/misoyacolombo" target="_blank" rel="noopener noreferrer" aria-label="Visit us on Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/ramenmisoyacolombo?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Visit us on Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://youtube.com/@japanesefoodnoodles?si=_fqz9mg9hdC-YV2X" target="_blank" rel="noopener noreferrer" aria-label="Visit us on YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>SITEMAP</h3><br>
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="reviews.html">Review</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>LOCATION</h3><br>
+                    <p>123 Trelawny Street, Bambalapitiya, Colombo 04</p>
+                    <p>Phone: (123) 456-7890</p>
+
+                    <br><br><br>
+
+                    <h3>RESERVATIONS</h3><br>
+                    <p>Please contact us to place your reservations:</p>
+                    <p>Phone: (123) 456-7888</p>
+                </div>
+
+                <div class="footer-section full-width">
+                    <p>We honor the rich traditions of Japanese cuisine, bringing authentic flavors to your table with every dish, crafted with respect and care for the culture.</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© MISO RESTAURANT 2025. ALL RIGHTS RESERVED.</p>
+            </div>
+        </footer>
+
+        <!-- Cart Popup -->
+        <div id="cart-popup" class="hidden">
+            <div class="cart-header">
+                <h2>Your Cart</h2>
+                <button id="close-cart" class="close-cart-btn">&times;</button>
+            </div>
+
+            <div id="cart-items">
+                <!--(JS will populate this):-->
+            </div>
+
+            <div class="cart-footer">
+                <p>Total: LKR <span id="cart-total">0.00</span></p>
+                <button class="checkout-btn">Checkout</button>
+            </div>
+        </div>
+
+
+    <script src="cart.js" defer></script>
+    <script src="script.js"></script>
+      
+
+    </body>
+</html>

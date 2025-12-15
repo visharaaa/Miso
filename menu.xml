@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<menu>
+    <category name="Appetizers">
+        <item>
+            <name>Edamame</name>
+            <description>Steamed young soybeans with sea salt</description>
+            <price>950.00</price>
+            <image>menu-images/edamame.jpg</image>
+        </item>
+        <item>
+            <name>Gyoza</name>
+            <description>Pan-fried dumplings filled with pork or vegetables</description>
+            <price>1,500.00</price>
+            <image>menu-images/gyoza.jpg</image>
+        </item>
+        <item>
+            <name>Agedashi Tofu</name>
+            <description>Crispy tofu in a savory soy-based broth</description>
+            <price>1,150.00</price>
+            <image>menu-images/tofu.jpg</image>
+        </item>
+        <item>
+            <name>Ebi Tempura</name>
+            <description>Lightly battered and fried shrimp</description>
+            <price>1,750.00</price>
+            <image>menu-images/tempura.jpg</image>
+        </item>
+        <item>
+            <name>Tako Wasabi</name>
+            <description>Octopus served with wasabi and pickled vegetables</description>
+            <price>1,600.00</price>
+            <image>menu-images/tako.jpg</image>
+        </item>
+        <item>
+            <name>Seaweed Salad</name>
+            <description>A refreshing salad of mixed seaweed with sesame dressing</description>
+            <price>1,100.00</price>
+            <image>menu-images/seaweed.jpg</image>
+        </item>
+    </category>
+
+    <category name="Sushi">
+        <item>
+            <name>California Roll</name>
+            <price>1500.00</price>
+            <description>Crab, avocado, and cucumber wrapped in seaweed.</description>
+            <image>menu-images/californiaroll.jpg</image>
+        </item>
+        <item>
+            <name>Spicy Tuna Roll</name>
+            <price>990.00</price>
+            <description>Fresh tuna mixed with spicy mayo.</description>
+            <image>menu-images/spicytuna.jpg</image>
+        </item>
+        <item>
+            <name>Dragon Roll</name>
+            <price>1200.00</price>
+            <description>Eel, avocado, and cucumber topped with shrimp.</description>
+            <image>menu-images/dragonroll.jpg</image>
+        </item>
+        <item>
+            <name>Rainbow Roll</name>
+            <price>1200.00</price>
+            <description>Colorful assortment of fish over a California Roll.</description>
+            <image>menu-images/rainbowroll.jpg</image>
+        </item>
+        <item>
+            <name>Salmon Nigiri</name>
+            <price>950.00</price>
+            <description>Fresh salmon on a small rice bed.</description>
+            <image>menu-images/salmon.jpg</image>
+        </item>
+        <item>
+            <name>Tuna Sashimi</name>
+            <price>950.00</price>
+            <description>Thinly sliced raw tuna served fresh.</description>
+            <image>menu-images/tuna.jpg</image>
+        </item>
+    </category>
+
+    <category name="Ramen">
+        <item>
+            <name>Shoyu Ramen</name>
+            <price>2250.00</price>
+            <description>Soy sauce-based broth with pork and egg.</description>
+            <image>menu-images/shoyu.jpg</image>
+        </item>
+        <item>
+            <name>Miso Ramen</name>
+            <price>2500.00</price>
+            <description>Rich miso broth with corn and pork belly.</description>
+            <image>menu-images/misoramen.jpg</image>
+        </item>
+        <item>
+            <name>Tonkotsu Ramen</name>
+            <price>2300.00</price>
+            <description>Creamy pork bone broth with chashu and egg.</description>
+            <image>menu-images/tonkotsu.jpg</image>   
+        </item>
+        <item>
+            <name>Spicy Ramen</name>
+            <price>1960.00</price>
+            <description>Spicy miso broth with ground pork and bamboo shoots.</description>
+            <image>menu-images/spicymiso.jpg</image>
+        </item>
+        <item>
+            <name>Vegetable Ramen</name>
+            <price>1500.00</price>
+            <description>Vegetarian broth with assorted vegetables.</description>
+            <image>menu-images/vegramen.jpg</image>
+        </item>
+        <item>
+            <name>Shio Ramen</name>
+            <price>2100.00</price>
+            <description>Light salt-based broth with chicken and green onions.</description>
+            <image>menu-images/shioramen.jpg</image>
+        </item>
+    </category>
+
+    <category name="Drinks">
+        <item>
+            <name>Iced Tea</name>
+            <price>800.00</price>
+            <description>Traditional iced tea.</description>
+            <image>menu-images/icedtea.jpg</image>
+        </item>
+        <item>
+            <name>Lemonade</name>
+            <price>750.00</price>
+            <description>Freshly squeezed lemonade.</description>
+            <image>menu-images/lemonade.jpg</image>
+        </item>
+        <item>
+            <name>Asahi</name>
+            <price>1400.00</price>
+            <description>Japanese beer.</description>
+            <image>menu-images/asahi.jpg</image>
+        </item>
+        <item>
+            <name>Matcha Latte</name>
+            <price>880.00</price>
+            <description>Milk-based matcha green tea.</description>
+            <image>menu-images/matcha.jpg</image>
+        </item>
+        <item>
+            <name>Sake</name>
+            <price>1200.00</price>
+            <description>Japanese lager beer.</description>
+            <image>menu-images/sake.jpg</image>
+        </item>
+        <item>
+            <name>Umeshu</name>
+            <price>1600.00</price>
+            <description>Sweet and fruity Japanese wine.</description>
+            <image>menu-images/umeshu.jpg</image>
+        </item>
+    </category>
+
+    <category name="Dessert">
+        <item>
+            <name>Mochi Ice Cream</name>
+            <price>950.00</price>
+            <description>Chewy rice cake filled with ice cream.</description>
+            <image>menu-images/mochi.jpeg</image>
+        </item>
+        <item>
+            <name>Matcha Cheesecake</name>
+            <price>1700.00</price>
+            <description>Rich cheesecake with a matcha twist.</description>
+            <image>menu-images/matchacheesecake.jpg</image>
+        </item>
+        <item>
+            <name>Red Bean Dorayaki</name>
+            <price>1200.00</price>
+            <description>Japanese pancakes filled with sweet red bean paste.</description>
+            <image>menu-images/dorayaki.jpg</image>
+        </item>
+        <item>
+            <name>Taiyaki</name>
+            <price>1300.00</price>
+            <description>Fish-shaped cake filled with custard or red bean.</description>
+            <image>menu-images/taiyaki.jpg</image>
+        </item>
+        <item>
+            <name>Fruit Parfait</name>
+            <price>1100.00</price>
+            <description>Unique blend of fruit mixture.</description>
+            <image>menu-images/parfait.jpeg</image>
+        </item>
+        <item>
+            <name>Anmitsu</name>
+            <price>1450.00</price>
+            <description>Creamy matcha ice cream with a side of fruits.</description>
+            <image>menu-images/anmitsu.jpg</image>
+        </item>
+    </category>
+</menu>

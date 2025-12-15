@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="reviews.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu — Order Now!</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"/>
+    <link rel="icon" type="image/png" href="images/flavicon.svg">
+    <link href='https://fonts.googleapis.com/css?family=League Spartan' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Darumadrop+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+</head>
+<body>
+
+    <header class="header">
+
+        <a href="home.html" class="logo">
+            <img src="images/misoheaderbeige.svg" alt="Miso Logo">
+        </a>
+
+            <ul class="navbar">
+                <li><a href="home.html">HOME</a></li>
+                <li><a href="about.html">ABOUT US</a></li>
+                <li><a href="menu.html">MENU</a></li>
+                <li><a href="reviews.html">REVIEWS</a></li>
+                <li><a href="#footer">CONTACT</a></li>
+            </ul>
+            
+            <div class="cta-button">
+                <button id="cart-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+                        <path d="M5.757 1.071a.5.5 0 0 1 .172.686L3.383 6h9.234L10.07 1.757a.5.5 0 1 1 .858-.514L13.783 6H15a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1v4.5a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 1 13.5V9a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h1.217L5.07 1.243a.5.5 0 0 1 .686-.172zM2 9v4.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V9zM1 7v1h14V7zm3 3a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 4 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 6 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 8 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3a.5.5 0 0 1 .5-.5m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3a.5.5 0 0 1 .5-.5"/>
+                    </svg>
+                </button>
+            </div>
+            
+                
+        <div class="toggle-btn">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        
+        <div class="dropdown-menu">
+                <button class="close-btn">&times;</button> 
+                <ul>
+                    <li><a href="home.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT US</a></li>
+                    <li><a href="menu.html">MENU</a></li>
+                    <li><a href="reviews.html">REVIEWS</a></li>
+                    <li><a href="#footer">CONTACT</a></li>
+                    <li>
+                        <button id="cart-btn-dropdown">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+                                <path d="M5.757 1.071a.5.5 0 0 1 .172.686L3.383 6h9.234L10.07 1.757a.5.5 0 1 1 .858-.514L13.783 6H15a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1v4.5a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 1 13.5V9a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h1.217L5.07 1.243a.5.5 0 0 1 .686-.172zM2 9v4.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V9zM1 7v1h14V7zm3 3a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 4 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 6 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 8 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3a.5.5 0 0 1 .5-.5m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3a.5.5 0 0 1 .5-.5"/>
+                            </svg>
+                        </button>                         
+                    </li>
+                </ul>
+        </div>
+
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+            const menu = document.querySelector(".dropdown-menu");
+            const toggleBtn = document.querySelector(".toggle-btn"); 
+            const closeBtn = document.querySelector(".close-btn");
+
+            toggleBtn.addEventListener("click", function () {
+                menu.classList.toggle("open");
+            });
+
+            closeBtn.addEventListener("click", function () {
+                menu.classList.remove("open");
+            });
+
+            // Close menu when clicking outside of it
+            document.addEventListener("click", function (event) {
+                if (!menu.contains(event.target) && !toggleBtn.contains(event.target)) {
+                    menu.classList.remove("open");
+                }
+            });                    
+            });
+
+            window.onscroll = function() { scrollFunction() };
+
+            function scrollFunction() {
+                const navbar = document.querySelector('.navbar');
+                const logo = document.querySelector('.logo img');
+                const header = document.querySelector('.header');
+                
+                if (document.body.scrollTop > 80 || document.documentElement.scrollTop > 80) {
+                    // Shrink navbar and logo
+                    navbar.style.fontSize = '14px';  // Smaller font size for the navbar links
+                    logo.style.height = '60px';      // Shrink logo size
+                    header.style.padding = '5px 5%'; // Reduce header padding
+                    header.style.background = '#ec3c20'
+                    
+                } else {
+                    // Reset to default size when scrolling up
+                    navbar.style.fontSize = '16px';  // Default font size for navbar
+                    logo.style.height = '80px';      // Default logo size
+                    header.style.padding = '10px 5%'; // Default header padding
+                    header.style.background = 'transparent'
+                }
+
+
+                document.addEventListener('DOMContentLoaded', function() {
+                const navLinks = document.querySelectorAll('.navbar a');
+                const currentPage = window.location.pathname.split('/').pop(); // Get the filename of the current page
+
+                navLinks.forEach(link => {
+                    const linkPath = link.getAttribute('href').split('/').pop();
+                    if (linkPath === currentPage) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+            }        
+    </script>
+
+    </header>
+
+<!-- HERO SECTION -->
+
+            <section class="review-hero">
+                <div class="hero-content">
+                    <img src="images/review2.svg" alt="Restaurant Logo" class="hero-logo">
+                </div>
+            </section>
+
+            
+<!-- REVIEWS SECTION -->
+
+            <section class="reviews-section">
+                <div class="reviews-container">
+
+                    <!-- Review Card -->
+                    <div class="review-card">
+                        <h3>Momo H.</h3>
+                        <p>The ramen transported me back to Tokyo. Absolutely delicious and comforting!</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <h3>Thrina S.</h3>
+                        <p>Fresh sushi, quick service, cozy ambiance. Will be back for sure.</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <h3>Shash S.</h3>
+                        <p>Perfect date night spot. The mochi dessert was my favorite!</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <h3>Dilani J.</h3>
+                        <p>I studied in Japan and this place hits all the right nostalgic notes.</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <h3>Mina M.</h3>
+                        <p>Hands down, the best miso soup I’ve had outside Japan. Highly recommend!</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <h3>Mark S.</h3>
+                        <p>Great variety, friendly staff, and really authentic flavors.</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <h3>Gemma S.</h3>
+                        <p>The atmosphere was wonderful and the gyoza was perfect!</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <h3>Wassa J.</h3>
+                        <p>I came here with my family and everyone left happy. Arigatou!</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+
+                    <div class="review-card">
+                        <h3>Tharu J.</h3>
+                        <p>The community here is great! I'm especially a fan of jazz nights at Miso!</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+    
+<!-- FOOTER -->
+
+
+        <footer id = "footer">
+            <div class="footer-container">
+                <div class="footer-section brand">
+                    <h1 class="footer-logo">MISO</h1>
+
+                    <br><br><br><br>
+
+                    <h3>SOCIALS</h3>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/misoyacolombo" target="_blank" rel="noopener noreferrer" aria-label="Visit us on Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/ramenmisoyacolombo?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Visit us on Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://youtube.com/@japanesefoodnoodles?si=_fqz9mg9hdC-YV2X" target="_blank" rel="noopener noreferrer" aria-label="Visit us on YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>SITEMAP</h3><br>
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="reviews.html">Review</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>LOCATION</h3><br>
+                    <p>123 Trelawny Street, Bambalapitiya, Colombo 04</p>
+                    <p>Phone: (123) 456-7890</p>
+
+                    <br><br><br>
+
+                    <h3>RESERVATIONS</h3><br>
+                    <p>Please contact us to place your reservations:</p>
+                    <p>Phone: (123) 456-7888</p>
+                </div>
+
+                <div class="footer-section full-width">
+                    <p>We honor the rich traditions of Japanese cuisine, bringing authentic flavors to your table with every dish, crafted with respect and care for the culture.</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© MISO RESTAURANT 2025. ALL RIGHTS RESERVED.</p>
+            </div>
+        </footer>
+
+
+
+        <!-- Cart Popup -->
+
+
+            <div id="cart-popup" class="hidden">
+                <div class="cart-header">
+                    <h2>Your Cart</h2>
+                    <button id="close-cart" class="close-cart-btn">&times;</button>
+                </div>
+
+                <div id="cart-items">
+                    <!--JS will populate-->
+                </div>
+
+                <div class="cart-footer">
+                    <p>Total: LKR <span id="cart-total">0.00</span></p>
+                    <button class="checkout-btn">Checkout</button>
+                </div>
+            </div>
+
+<script src="cart.js" defer></script>
+<script src="script.js"></script>
+
+</body>
+</html>

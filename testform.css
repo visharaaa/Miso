@@ -1,0 +1,423 @@
+body {
+    font-family: "League Spartan", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #ec3c20;
+}
+
+.logo-container {
+    padding: 20px;
+    background-color: #ec3c20;
+}
+
+.logo-container img {
+    width: 100%;  
+    height: auto;  
+    object-fit: contain;
+}
+
+.divider {
+    width: 100%;
+    height: 1px;
+    background-color: #ebe9e6;
+}
+
+.order-container {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #ec3c20;
+}
+
+.order-form {
+    flex: 1;
+    padding: 30px;
+    background-color: #ec3c20;
+}
+
+.order-summary {
+    flex: 1;
+    padding: 30px;
+    background-color: white;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    margin-bottom: 15px;
+    border: 1px solid #fff;
+    border-radius: 5px;
+    color: #000;
+    background-color: #fff;
+}
+
+select {
+    font-family: "League Spartan", sans-serif;
+    font-size: 16px;
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+.row div {
+    flex: 1;
+}
+
+.checkbox-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 15px;
+    gap: 5px;
+}
+
+.checkbox-container div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.checkbox-container input[type="checkbox"] {
+    display: none;
+}
+
+.checkbox-container input[type="checkbox"] + label {
+    position: relative;
+    padding-left: 30px;
+    font-size: 14px;
+    font-weight: 200;
+    cursor: pointer;
+    line-height: 1.2;
+    display: flex;
+    align-items: center;
+}
+
+.checkbox-container input[type="checkbox"] + label::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: -2px;
+    width: 14px;
+    height: 14px;
+    background-color: #fff;
+    border: 2px solid #ebe9e6;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, border 0.3s ease;
+}
+
+.checkbox-container input[type="checkbox"]:checked + label::before {
+    background-color: #FFF;
+    border-color: #FFF;
+}
+
+.checkbox-container input[type="checkbox"]:checked + label::after {
+    content: "✔";
+    position: absolute;
+    left: 3px;
+    top: 1px;
+    color: #ec3c20;
+    font-size: 12px;
+}
+
+.checkbox-container input[type="checkbox"]:hover + label::before {
+    border-color: #FFF;
+}
+
+.checkbox-container input[type="checkbox"] + label {
+    transform: translateY(-2px);
+}
+
+
+.logo-container img {
+    width: auto;
+    height: 80px;
+}
+
+#more-instructions {
+    resize: none;
+    font-family: "League Spartan", sans-serif;
+    font-size: 16px;
+    padding: 12px;
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid #fff;
+    background-color: #fff;
+    color: #000;
+}
+
+.payment-method-container {
+    width: 100%;
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid #ebe9e6;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.payment-option {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 30px;
+    width: 100%;
+}
+
+/* Radio Button */
+.payment-option input[type="radio"] {
+    accent-color: #ec3c20;
+    width: 18px;
+    height: 18px;
+    margin-top: 8px;
+}
+
+.payment-option label {
+    font-size: 18px;
+    font-weight: 100;
+    flex-grow: 1;
+}
+
+/* Style for the payment icons */
+.payment-icon {
+    width: 50px;
+    height: 50px;
+    margin-left: 10px;
+}
+
+.cash-icon {
+    width: 50px;  
+    height: 50px
+}
+
+.visa-master-container {
+    display: flex;
+}
+
+.visa-master-container img {
+    margin-left: 2px;
+}
+
+.payment-method-container hr {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+
+/* Confirm Order Button */
+
+
+.confirm-order-container {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.confirm-order-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #FFF;
+    color: #000;
+    font-size: 20px;
+    font-weight: bold;
+    border: 1px solid #000;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-left: 0;
+    margin-top: 20px;
+    font-family: 'League Spartan';
+}
+
+.confirm-order-btn:hover {
+    background-color: #000;
+    border-color: #b94e36;
+}
+
+
+/* Order Confirmation Message */
+
+
+.order-confirmation {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #ec3c20;
+    color: #fff;
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    text-align: center;
+    padding: 0 20px;
+    flex-direction: column;
+}
+
+.order-confirmation.fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.confirmation-gif {
+    width: 200px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.error-message {
+    color: red;
+    font-size: 0.9em;
+    margin-top: 5px;
+    display: block;
+}
+
+.error-border {
+    border: 2px solid red !important;
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+
+
+
+/* Error message */
+
+
+.error-message {
+    color: black;
+    font-size: 12px;
+    display: none; /* Hidden by default */
+    margin-top: -10px; 
+    margin-bottom: 10px; 
+}
+
+/* Border highlight for error */
+input:focus.invalid {
+    border: 2px solid green;
+}
+
+.order-summary {
+    background-color: #f4f4f4;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    width: auto;
+    max-width: auto;
+    margin: 0 auto;
+}
+
+.order-summary h2 {
+    font-size: 1.5em; 
+    margin-bottom: 15px;
+    text-align: center;
+    color: #333;
+}
+
+.summary-box {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Cart Item Styles */
+
+
+.cart-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #e0e0e0;
+    margin-top: 10px;
+}
+
+.cart-item .item-row {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+    align-items: center;  /* all items in the row are vertically aligned */
+}
+
+.cart-item .item-name {
+    font-size: 1em;
+    font-weight: bold;
+    color: #333;
+    flex: 2;  
+}
+
+.cart-item .item-quantity {
+    font-size: 1em;
+    color: #555;
+    min-width: 50px; 
+    text-align: center; 
+    flex: 1;  
+    margin-left: -250px;  
+}
+
+.cart-item .item-price {
+    font-size: 1em;
+    color: #555;
+    text-align: right;  
+    flex: 1;  
+}
+
+
+
+
+/* Order Total Section */
+
+
+
+#order-total {
+    margin-top: 30px;
+}
+
+#order-total div {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    margin-top: -10px; 
+    font-size: 18px;
+}
+
+#order-total div:last-child {
+    border-bottom: none;
+}
+
+#order-total .total-label {
+    font-size: 1em;
+    color: #333;
+}
+
+#order-total .total-value {
+    font-size: 1em;
+    color: #ec3c20; 
+    font-weight: bold;
+    text-align: right; 
+}
